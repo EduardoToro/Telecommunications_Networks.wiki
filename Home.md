@@ -8,8 +8,9 @@ Se basa en capas con el fin de:
 * Normalizar componentes de la red, permitiendo el desarrollo y soporte de productos de diferentes fabricantes. 
 * Permitir que distintos tipos de software y hardware se puedan comunicar entre sí. 
 * Los cambios en una de las capas no afectan las demás. 
-Las 7 capas del modelo OSI son las siguientes: 
-https://www.definicionabc.com/wp-content/uploads/tecnologia/OSI-International-Organization-Standardization-MODELO.jpg
+
+Las 7 capas del [modelo OSI](https://www.definicionabc.com/wp-content/uploads/tecnologia/OSI-International-Organization-Standardization-MODELO.jpg), en orden ascendente, son las siguientes: 
+![Orden Ascendente Modelo OSI](https://github.com/EduardoToro/Telecommunications_Networks/blob/main/Image/Modelo_OSI.jpg)
 1. Activa, desactiva y mantiene el enlace físico entre sistemas finales. 
 2. Tránsito de datos confiable a través de un enlace físico. 
 3. Selección de ruta, direccionamiento, y enrutamiento. 
