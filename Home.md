@@ -1,1 +1,2 @@
-¡Welcome to the Telecommunications Networks!
+# Introducción
+Bienvenidos al repositorio donde se trabajará el contenido detallado de la materia "Redes de Telecomunicaciones" mediante el software libre [Packet Tracer](https://www.netacad.com/es/courses/packet-tracer). Al final del repositorio se encontrará un pdf con toda la información teórica de la materia, es decir, solo se hará énfasis en la parte de código para configurar los diferentes dispositivos y redes.
